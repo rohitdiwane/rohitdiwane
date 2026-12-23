@@ -1,5 +1,5 @@
 ## Hi there 👋 I'm Rohit. 
-- I am working as an AI Research Engineer. I have 3+ years of experience in the AI/ML domain.
+- I am working as an AI Research Engineer. I have 5+ years of experience in the AI/ML domain.
 - I have completed a Ph.D. in AI/ML. Published the research paper in Scopus and international journals.
   ##### Research Gate: (https://www.researchgate.net/profile/Rohit-Diwane?ev=hdr_xprf),
   ##### Google Scholar: (https://scholar.google.com/citations?user=5twNShkAAAAJ&hl=en)
