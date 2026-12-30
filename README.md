@@ -4,7 +4,8 @@
   ##### Research Gate: https://www.researchgate.net/profile/Rohit-Diwane?ev=hdr_xprf
   ##### Google Scholar: https://scholar.google.com/citations?user=5twNShkAAAAJ&hl=en
   ##### Hugging face: https://huggingface.co/rohitdiwane
-- Mainly working on LLM fine-tuning, I used the PEFT technique - LoRA. For the training, I used an A100 machine on the AWS and GCP cloud platforms. 
+- Mainly working on LLM fine-tuning, dataset curation, evaluation, etc.
+- Architecture creation 
 <!--
 **rohitdiwane/rohitdiwane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
